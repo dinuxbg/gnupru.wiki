@@ -1,4 +1,14 @@
+### PRU ELF file format
+Below are some notes on the currently implemented PRU ELF file format in binutils. Comments and suggestions to make it compatible with TI's toolchain are welcome.
+
+The current example uses the old UIO pru loader. Binutils PRU ELF firmware files have **not** been tested yet with [remoteproc](http://processors.wiki.ti.com/index.php/PRU-ICSS_Remoteproc_Driver).
+
+PRU ELF machine code was arbitrarily chosen to be EM_PRU=0xfebc.
+
+DATA segment is at offset 0x0. TEXT segment is put by linker at offset 0x20000000. The PMEM byte address can be calculated by masking bits 29-31 of the TEXT segment address.
+
 ### Assorted notes on defining a **new** GCC PRU ABI
+The currently implemented register assignment in GCC PRU is not optimal for using the multiply instructions. Below is proposed a new GCC PRU ABI. Comments and suggestions to make it compatible with TI's C compiler are welcome.
 
 Values in registers are aligned to 32bits. Consequently, function arguments are aligned to 32bits. For example, f(char a, char b) will store "a" and "b" in the lower 8bits of two separate registers r14.b0 and r15.b0.
 
