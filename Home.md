@@ -18,6 +18,8 @@ Little endianness is assumed.
 
 Compiler is not aware and will not make use of register banks.
 
+TODO: Try to align with TI PRU. See http://www.ti.com/lit/ug/spruhv7/spruhv7.pdf , table 6-3, page 101.
+ 
 ### Notes on register assignment
 Reg#   | Usage             | Rationale and comments
 -------|-------------------|----
