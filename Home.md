@@ -3,7 +3,7 @@ Below are some notes on the currently implemented PRU ELF file format in binutil
 
 The current example uses the old UIO pru loader. Binutils PRU ELF firmware files have **not** been tested yet with [remoteproc](http://processors.wiki.ti.com/index.php/PRU-ICSS_Remoteproc_Driver).
 
-PRU ELF machine code was arbitrarily chosen to be EM_PRU=0xfebc.
+PRU ELF machine code was arbitrarily chosen to be EM_PRU=0xfebc, whereas TI toolchain uses 0x90. This is due to historical reasons because gnupru was started before TI C was anounced. Once ELF relocations are synchronized, gnupru will switch to 0x90.
 
 DATA segment is at offset 0x0. TEXT segment is put by linker at offset 0x20000000. The PMEM byte address can be calculated by masking bits 29-31 of the TEXT segment address.
 
