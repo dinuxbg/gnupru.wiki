@@ -24,3 +24,4 @@ Endianness.                       | Both supported.              | Only little e
 PRU core versions.                | All supported.               | Only AM33xx version supported. AM437x should also work but has not been tested.
 __R30/__R31 builtin variables.    | Supported.                   | Similar functionality available via inline assembler. See the blinking-led example.
 Stack organization.               | **TODO**                     | **TODO**
+Data variables initialization.    | Both --rom_model and --ram_model supported. | PRU GCC/Newlib CRT supports only load-time variable initialization (equivalent of TI's --ram_model)
