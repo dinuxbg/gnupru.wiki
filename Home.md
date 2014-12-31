@@ -18,6 +18,7 @@ PRU_S10_PCREL	                  | e  | qbeq text_label, r1,r2
 PRU_U8_PCREL                      | f  | loop text_label, r0
 ????		                  | b  | .uint text_or_data_label ; 4 bytes
 ????		                  | 8  | .ushort text_or_data_label ; 2 bytes
+????		                  | 12 | ldi32 r0, data_or_text_label
 
 ### GCC PRU ABI
 The TI PRU C ABI is described in http://www.ti.com/lit/ug/spruhv7/spruhv7.pdf , table 6-3, page 101. Below are pointed only the differences between GCC PRU and TI PRU C.
