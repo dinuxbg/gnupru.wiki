@@ -16,8 +16,8 @@ PRU_U16      	                  | 9  | ldi r0, text_or_data_label
 PRU_U16      	                  | 6  | jmp text_label
 PRU_S10_PCREL	                  | e  | qbeq text_label, r1,r2
 PRU_U8_PCREL                      | f  | loop text_label, r0
-????		                  | b  | .uint text_or_data_label ; 4 bytes
-????		                  | 8  | .ushort text_or_data_label ; 2 bytes
+BFD_RELOC_32                      | b  | .uint text_or_data_label ; 4 bytes
+BFD_RELOC_16	                  | 8  | .ushort text_or_data_label ; 2 bytes
 ????		                  | 12 | ldi32 r0, data_or_text_label
 
 ### GCC PRU ABI
