@@ -1,14 +1,14 @@
 ### PRU ELF file format
-Below are some notes on the currently implemented PRU ELF file format in binutils. Comments and suggestions to make it compatible with TI's toolchain are welcome.
-
 The current example uses the old UIO pru loader. Binutils PRU ELF firmware files have **not** been tested yet with [remoteproc](http://processors.wiki.ti.com/index.php/PRU-ICSS_Remoteproc_Driver).
 
-PRU ELF machine code was arbitrarily chosen to be EM_PRU=0xfebc, whereas TI toolchain uses 0x90. This is due to historical reasons because gnupru was started before TI C was anounced. Once ELF relocations are synchronized, gnupru will switch to 0x90.
+Please note that sometimes the PRU Binutils ELF format changes from release-to-release. Intention is to slowly make it compatible with the TI ELF format. User impact of these changes should be minimal - just rebuild all source files when upgrading the toolchain.
+
+PRU ELF machine code previously was arbitrarily chosen to be EM_PRU=0xfebc. Now both PRU-GCC and TI toolchain use 0x90.
 
 DATA segment is at offset 0x0. TEXT segment is put by linker at offset 0x20000000. The PMEM byte address can be calculated by masking bits 29-31 of the TEXT segment address.
 
-## TI ELF PRU Format
-Relocations:
+## TI ELF PRU RelocationsRelocations:
+Currently the Binutils and TI ELF relocations are NOT compatible. In simple terms, intermediate object files cannot yet be mixed between the two toolchains.
 
 Current Binutils/GCC equivalent   | ID | example generator for this relocation
 ----------------------------------|----|--------------------------------
