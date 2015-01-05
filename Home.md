@@ -32,7 +32,7 @@ Near/far data pointers.           | Supported.                   | Not supported
 Register packing.                 | A single 32-bit register can hold four distinct 8-bit variables. | No packing supported. One register per variable.
 Function argument packing.        | Arguments "fill-in the available holes". | Arguments are placed in strictly consecutive registers, aligned to 32 bits.
 Intrinsics, e.g. __xin,__xout,.   | Supported.                   | Planned to be supported, either via __builtin or inline assembly macros.
-C++                               | Supported.                   | Not currently supported. Might not be that hard to implement, should anybody need it.
+C++                               | Supported.                   | Preliminary support. Not tested much.
 Endianness.                       | Both supported.              | Only little endianness supported.
 PRU core versions.                | All supported.               | Only AM33xx version supported. AM437x should also work but has not been tested.
 __R30/__R31 builtin variables.    | Supported.                   | Similar functionality available via inline assembler. See the blinking-led example.
