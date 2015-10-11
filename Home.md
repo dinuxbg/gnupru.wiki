@@ -1,5 +1,5 @@
 ### PRU ELF file format
-The current example uses the old UIO pru loader. Binutils PRU ELF firmware files have **not** been tested yet with [remoteproc](http://processors.wiki.ti.com/index.php/PRU-ICSS_Remoteproc_Driver).
+The current [examples](https://github.com/dinuxbg/pru-gcc-examples) use the old UIO pru loader. [Remoteproc](http://processors.wiki.ti.com/index.php/PRU-ICSS_Remoteproc_Driver) kernel driver requires a small patch in order to load binutils PRU ELF firmware images. See [examples' issue #2](https://github.com/dinuxbg/pru-gcc-examples/issues/2) for more information.
 
 Please note that sometimes the PRU Binutils ELF format changes from release-to-release. Intention is to slowly make it compatible with the TI ELF format. User impact of these changes should be minimal - just rebuild all source files when upgrading the toolchain.
 
