@@ -35,6 +35,6 @@ Intrinsics, e.g. __xin,__xout,.   | Supported.                   | Planned to be
 C++                               | Supported.                   | Preliminary support. Not tested much.
 Endianness.                       | Both supported.              | Only little endianness supported.
 PRU core versions.                | All supported.               | Only AM33xx version supported. AM437x should also work but has not been tested.
-__R30/__R31 builtin variables.    | Supported.                   | Similar functionality available via inline assembler. See the blinking-led example.
+__R30/__R31 builtin variables.    | Supported.                   | Similar functionality available via read_r30/write_r30/read_r31/write_r31 macros from \<pru/io.h\>.
 Stack organization.               | **TODO**                     | **TODO**
 Data variables initialization.    | Both --rom_model and --ram_model supported. | PRU GCC/Newlib CRT supports only load-time variable initialization (equivalent of TI's --ram_model)
