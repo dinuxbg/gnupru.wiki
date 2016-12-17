@@ -12,16 +12,15 @@ Currently the Binutils and TI ELF relocations are NOT compatible. In simple term
 
 Current Binutils/GCC equivalent   | TI ID | example generator for this relocation
 ----------------------------------|-------|-------------------------------------------
-PRU_U8 - OBSOLETE - WILL REMOVE   | ?     | add r0, r0, text_or_data_label
 PRU_U16      	                  | 9     | ldi r0, data_label
 PRU_U16_PMEMIMM **[1]**           | 6     | jmp text_label; ldi r0, %pmem(text_label)
 PRU_S10_PCREL	**[1]**           | e     | qbeq text_label, r1,r2
 PRU_U8_PCREL    **[1]**           | f     | loop text_label, r0
 PRU_32_PMEM	**[1]**           | a     | .4byte %pmem(text_label)
 PRU_16_PMEM	**[1]**           | 5     | .2byte %pmem(text_label)
-BFD_RELOC_32                      | b     | .uint text_or_data_label ; 4 bytes
-BFD_RELOC_16	                  | 8     | .ushort text_or_data_label ; 2 bytes
-????		                  | 12    | ldi32 r0, data_or_text_label
+BFD_RELOC_32                      | b     | .uint data_label ; 4 bytes
+BFD_RELOC_16	                  | 8     | .ushort data_label ; 2 bytes
+????		                  | 12    | ldi32 r0, data_label
 
 **[1]** GNU uses byte addressing, whereas TI uses word addresses!
 
