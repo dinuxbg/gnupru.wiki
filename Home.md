@@ -31,7 +31,7 @@ Item                              | TI PRU C                     | PRU-GCC
 ----------------------------------|------------------------------|-----------------------------------------
 Return address.                   | RA is r3.w2                  | RA is r3. This is due to current design of the pru-gcc port, and its inability to pack multiple variables into a single register.
 Pointers to text segment.         | Pointer size is 16-bit.      | All pointers, including function pointers, are 32-bit.
-Text labels in assembler.         |                              | Assembler programmers must mark all text labels with %pmem(__label__). Internally linker uses byte-addressing for text segment, so this explicit macro is needed to convert the byte-address to word-address.
+Text labels in assembler.         | $CODE(text_label)            | Assembler programmers must mark all text labels with %pmem(__label__). Internally linker uses byte-addressing for text segment, so this explicit macro is needed to convert the byte-address to word-address.
 Near/far data pointers.           | Supported.                   | Not supported.
 Register packing.                 | A single 32-bit register can hold four distinct 8-bit variables. | No packing supported. One register per variable.
 Function argument packing.        | Arguments "fill-in the available holes". | Arguments are placed in strictly consecutive registers, aligned to 32 bits.
