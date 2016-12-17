@@ -10,15 +10,16 @@ DATA segment is at offset 0x0. TEXT segment is put by linker at offset 0x2000000
 ## TI ELF PRU RelocationsRelocations:
 Currently the Binutils and TI ELF relocations are NOT compatible. In simple terms, intermediate object files cannot yet be mixed between the two toolchains.
 
-Current Binutils/GCC equivalent   | ID | example generator for this relocation
-----------------------------------|----|--------------------------------
-PRU_U16      	                  | 9  | ldi r0, text_or_data_label
-PRU_U16      	                  | 6  | jmp text_label
-PRU_S10_PCREL	                  | e  | qbeq text_label, r1,r2
-PRU_U8_PCREL                      | f  | loop text_label, r0
-BFD_RELOC_32                      | b  | .uint text_or_data_label ; 4 bytes
-BFD_RELOC_16	                  | 8  | .ushort text_or_data_label ; 2 bytes
-????		                  | 12 | ldi32 r0, data_or_text_label
+Current Binutils/GCC equivalent   | ID | example generator for this relocation        | Notes
+----------------------------------|----|----------------------------------------------|---
+PRU_U8 - OBSOLETE - WILL REMOVE   | ?  | add r0, r0, text_or_data_label               |
+PRU_U16      	                  | 9  | ldi r0, data_label                           |
+PRU_U16_PMEMIMM                   | 6  | jmp text_label; ldi r0, %pmem(text_label)    | GNU uses byte addressing, whereas TI uses word addresses!
+PRU_S10_PCREL	                  | e  | qbeq text_label, r1,r2                       |
+PRU_U8_PCREL                      | f  | loop text_label, r0                          |
+BFD_RELOC_32                      | b  | .uint text_or_data_label ; 4 bytes           |
+BFD_RELOC_16	                  | 8  | .ushort text_or_data_label ; 2 bytes         |
+????		                  | 12 | ldi32 r0, data_or_text_label                 |
 
 ### GCC PRU ABI
 The TI PRU C ABI is described in http://www.ti.com/lit/ug/spruhv7a/spruhv7a.pdf , table 6-3, page 101. Below are pointed only the differences between GCC PRU and TI PRU C.
