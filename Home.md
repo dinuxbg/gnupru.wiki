@@ -8,11 +8,11 @@ PRU ELF machine code previously was arbitrarily chosen to be EM_PRU=0xfebc. Now 
 DATA segment is at offset 0x0. TEXT segment is put by linker at offset 0x20000000. The PMEM byte address can be calculated by masking bits 29-31 of the TEXT segment address.
 
 ## TI ELF PRU RelocationsRelocations:
-Currently the Binutils and TI ELF relocations are NOT compatible. In simple terms, intermediate object files cannot yet be mixed between the two toolchains.
+Work is ongoing to make Binutils and TI ELF relocations compatible. In simple terms, goal is to allow intermediate object files to be freely mixed between the two toolchains.
 
 Current Binutils/GCC equivalent   | TI ID | example generator for this relocation
 ----------------------------------|-------|-------------------------------------------
-????      	                  | 1     |
+????      	                  | 1     | Debug REL relocation.
 PRU_16_PMEM	                  | 5     | .2byte %pmem(text_label)
 PRU_U16_PMEMIMM                   | 6     | jmp text_label; ldi r0, %pmem(text_label)
 BFD_RELOC_16	                  | 8     | .ushort data_label ; 2 bytes
@@ -35,6 +35,7 @@ The TI PRU C ABI is described in http://www.ti.com/lit/ug/spruhv7a/spruhv7a.pdf 
 
 Item                              | TI PRU C                     | PRU-GCC
 ----------------------------------|------------------------------|-----------------------------------------
+Optional label operand marker.    | <code>||LABELOP||</code>     | <code>%label(LABELOP)</code>
 Pointers to text segment.         | Pointer size is 16-bit.      | All pointers, including function pointers, are 32-bit.
 Text labels in assembler.         | $CODE(text_label)            | Assembler programmers must mark all text labels with %pmem(__label__). Internally linker uses byte-addressing for text segment, so this explicit macro is needed to convert the byte-address to word-address.
 Near/far data pointers.           | Supported.                   | Not supported.
