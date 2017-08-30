@@ -38,7 +38,7 @@ Item                              | TI PRU C                     | PRU-GCC
 Optional label operand marker.    | `||LABELOP||`                | `%label(LABELOP)`
 Pointers to text segment.         | Pointer size is 16-bit.      | All pointers, including function pointers, are 32-bit.
 Text labels in assembler.         | `$CODE(text_label)`          | Assembler programmers must mark all text labels with `%pmem(__label__)`. Internally linker uses byte-addressing for text segment, so this explicit macro is needed to convert the byte-address to word-address.
-Near/far data pointers.           | Supported.                   | Not supported.
+Near/far data pointers.           | Supported.                   | Not applicable. Symbols are loaded with LDI32, which can be relaxed by linker.
 Register packing.                 | A single 32-bit register can hold four distinct 8-bit variables. | No packing supported. One register per variable.
 Function argument packing.        | Arguments "fill-in the available holes". | Arguments are placed in strictly consecutive registers, aligned to 32 bits.
 Intrinsics, e.g. __xin,__xout,.   | Supported.                   | Planned to be supported, either via __builtin or inline assembly macros.
