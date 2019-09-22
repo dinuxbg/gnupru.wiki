@@ -25,7 +25,7 @@ Near/far data pointers.           | Supported.                   | Not applicabl
 Intrinsics, e.g. __xin,__xout,.   | Supported.                   | Planned to be supported, either via __builtin or inline assembly macros.
 C++                               | Supported.                   | Preliminary support. Not tested much.
 Endianness.                       | Both supported.              | Only little endianness supported.
-PRU core versions.                | All supported.               | Only AM33xx version supported. AM437x should also work but has not been tested.
+PRU core versions.                | All supported.               | Only silicon version 3 is supported. AM33xx has been tested, but AM437x and AM572x and AM65x should also work. |
 __R30/__R31 builtin variables.    | Supported.                   | Similar functionality available via read_r30/write_r30/read_r31/write_r31 macros from \<pru/io.h\>.
 Data variables initialization.    | Both --rom_model and --ram_model supported. | PRU GCC/Newlib CRT supports only load-time variable initialization (equivalent of TI's --ram_model)
 cinit ELF section. .              | Supported.                   | N/A because --rom_model is not supported.
