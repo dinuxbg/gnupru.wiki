@@ -7,3 +7,9 @@ Welcome to the PRU GCC Wiki.
 [[Random notes about the LOOP instruction|Loop]]
 
 [[Notes On PRU Multiplication|Multiplication]]
+
+[PRU-specific notes for GNU Assembler](https://sourceware.org/binutils/docs/as/PRU_002dDependent.html)
+
+[PRU-specific GCC Pragmas](https://gcc.gnu.org/onlinedocs/gcc/PRU-Pragmas.html)
+
+[PRU-specific GCC Options](https://gcc.gnu.org/onlinedocs/gcc/PRU-Options.html)
