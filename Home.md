@@ -1,15 +1,16 @@
-### GCC PRU Wiki
+## GCC PRU Wiki
 
 Welcome to the PRU GCC Wiki.
 
-[[ABI Compatibility With TI's Proprietary Toolchain|ABI]]
+### Toolchain Notes
 
-[[Random notes about the LOOP instruction|Loop]]
+ * [[ABI Compatibility With TI's Proprietary Toolchain|ABI]]
+ * [[Random notes about the LOOP instruction|Loop]]
+ * [[Notes On PRU Multiplication|Multiplication]]
+ * [PRU-specific notes for GNU Assembler](https://sourceware.org/binutils/docs/as/PRU_002dDependent.html)
+ * [PRU-specific GCC Pragmas](https://gcc.gnu.org/onlinedocs/gcc/PRU-Pragmas.html)
+ * [PRU-specific GCC Options](https://gcc.gnu.org/onlinedocs/gcc/PRU-Options.html)
 
-[[Notes On PRU Multiplication|Multiplication]]
-
-[PRU-specific notes for GNU Assembler](https://sourceware.org/binutils/docs/as/PRU_002dDependent.html)
-
-[PRU-specific GCC Pragmas](https://gcc.gnu.org/onlinedocs/gcc/PRU-Pragmas.html)
-
-[PRU-specific GCC Options](https://gcc.gnu.org/onlinedocs/gcc/PRU-Options.html)
+### Examples
+ * https://github.com/dinuxbg/pru-gcc-examples
+ * https://github.com/dinuxbg/beaglemic
