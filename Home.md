@@ -10,7 +10,10 @@ Welcome to the PRU GCC Wiki.
  * [PRU-specific notes for GNU Assembler](https://sourceware.org/binutils/docs/as/PRU_002dDependent.html)
  * [PRU-specific GCC Pragmas](https://gcc.gnu.org/onlinedocs/gcc/PRU-Pragmas.html)
  * [PRU-specific GCC Options](https://gcc.gnu.org/onlinedocs/gcc/PRU-Options.html)
- * [[PRU Opcodes notes saved from TI Wiki|processors.wiki.ti.com-Programmable_Realtime_Unit]]
+
+### PRU Online Documentation Resources
+
+ * [[Collection Of Online Documentation Resources]|Resources]]
 
 ### Examples
  * https://github.com/dinuxbg/pru-gcc-examples
