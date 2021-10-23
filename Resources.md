@@ -13,6 +13,7 @@ This is a collection of online documentation resources for the TI PRU processor.
    * [AM64x](https://www.ti.com/lit/pdf/spruim2) - chapter 6.4.
    * [AM65x](https://www.ti.com/lit/pdf/spruid7) - chapter 6.5.
    * [TDA4VM](https://www.ti.com/lit/pdf/spruil1) - chapter 6.6.
+ * [AM335x PRU-ICSS Reference Guide](https://www.elinux.org/File:Am335xPruReferenceGuide.pdf) is an old TI document which is no longer available from https://ti.com .
 
 ## Other Documentation From TI
  * [Video trainings from TI](https://training.ti.com/pru-training-series).
