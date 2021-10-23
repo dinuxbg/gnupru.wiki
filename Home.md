@@ -13,7 +13,7 @@ Welcome to the PRU GCC Wiki.
 
 ### PRU Online Documentation Resources
 
- * [[Collection Of Online Documentation Resources]|Resources]]
+ * [[Collection Of Online Documentation Resources|Resources]]
 
 ### Examples
  * https://github.com/dinuxbg/pru-gcc-examples
