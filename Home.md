@@ -6,6 +6,7 @@ Welcome to the PRU GCC Wiki.
 
  * [[ABI Compatibility With TI's Proprietary Toolchain|ABI]]
  * [[Random notes about the LOOP instruction|Loop]]
+ * [[Random notes about the Carry bit|Carry]]
  * [[Notes On PRU Multiplication|Multiplication]]
  * [PRU-specific notes for GNU Assembler](https://sourceware.org/binutils/docs/as/PRU_002dDependent.html)
  * [PRU-specific GCC Pragmas](https://gcc.gnu.org/onlinedocs/gcc/PRU-Pragmas.html)
