@@ -15,6 +15,7 @@ Welcome to the PRU GCC Wiki.
 ### PRU Online Documentation Resources
 
  * [[Collection Of Online Documentation Resources|Resources]]
+ * [[The lost PRU machine code documentation from TI|processors.wiki.ti.com-Programmable_Realtime_Unit]]
 
 ### Examples
  * https://github.com/dinuxbg/pru-gcc-examples
